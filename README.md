@@ -1,1 +1,1 @@
-# aws-code-build-pipeline
+# aws-CodeBuild-pipeline
